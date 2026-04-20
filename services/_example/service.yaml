@@ -1,0 +1,26 @@
+# service.yaml -- Every service must have one of these.
+# This declares ownership and prevents duplicate execution.
+
+name: example-service
+owner: your-hostname          # Run `hostname` to get this. Only this machine runs the service.
+schedule: "0 7 * * *"        # Cron expression. When this service fires.
+description: >
+  One sentence describing what this service does and what systems it touches.
+
+# What credentials does this service need?
+dependencies:
+  - ANTHROPIC_API_KEY
+  - GOOGLE_CREDS_FILE
+  - CONTENT_CALENDAR_SHEET_ID
+
+# What external systems does this service write to?
+writes_to:
+  - "Content Calendar Google Sheet (status column)"
+  - "Google Drive (uploaded files)"
+
+# What external systems does this service read from?
+reads_from:
+  - "Content Calendar Google Sheet (scheduled posts)"
+
+# Optional: alert channel for failures
+alert_channel: "#system-registry"

@@ -1,0 +1,43 @@
+# Example client configuration
+# One YAML file per clinic. This is the source of truth for a client's setup.
+# Copy this template when onboarding a new clinic.
+
+client:
+  name: "Example Wellness Clinic"
+  slug: "example-wellness"           # Used in URLs, filenames, tags
+  location: "Austin, TX"
+  timezone: "America/Chicago"
+
+ghl:
+  location_id: ""                    # GHL sub-account ID
+  calendar_id: ""                    # Booking calendar ID
+  pipeline_id: ""                    # Sales pipeline ID
+
+services:
+  - hrt                              # Hormone Replacement Therapy
+  - weight-loss                      # GLP-1 / Weight Management
+  - peptides                         # Peptide Therapy
+
+meta_ads:
+  ad_account_id: ""                  # act_XXXXXXXXXX
+  pixel_id: ""                       # Meta Pixel ID
+  page_id: ""                        # Facebook Page ID
+  daily_budget: 50                   # Target daily spend
+
+landing_pages:
+  domain: ""                         # e.g., examplewellness.medmatrixusa.com
+  pages:
+    - slug: "hrt"
+      title: "Hormone Therapy"
+      offer: "$100 voucher"
+    - slug: "weight-loss"
+      title: "Medical Weight Loss"
+      offer: "Free consultation"
+
+content:
+  brand_voice: "professional but warm"
+  target_demo: "Women 35-55, health-conscious, frustrated with conventional medicine"
+  posting_schedule:
+    instagram: "3x/week"
+    facebook: "3x/week"
+    youtube: "1x/week"

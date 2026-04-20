@@ -1,0 +1,28 @@
+# Secrets
+.env
+credentials.json
+token.json
+*.json.bak
+
+# Temp files
+.tmp/
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.cursor/
+.claude/
+
+# Node (if landing pages are added)
+node_modules/
+.next/
